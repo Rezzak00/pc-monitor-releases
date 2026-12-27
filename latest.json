@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "notes": "",
+  "pub_date": "2026-12-27T23:05:26Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUek1mdlZ4NVVoMG1DVHhXcXJtVndhbit3MjJHS1hmcy9nUnFaaVpDV29CdU93dnZ1SklqMnc5REN6a0F2R3VxcTBvdHhhWU9WTE5NSmFtUHJZV3JDR2QwTUpiRGRtUkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDEyNjIyCWZpbGU6UEMgTW9uaXRvcl8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKV3hnTWJNQk5LY2hLckpQWWVYcFU2VEE3RjdxOGErSHh1YzZYMHZydDV4Zksxbm00TnhWbmR2SmJRVWVDWUIxK2Vxb09qbUFUbzRFZXZid1JRTEJIQkE9PQo=",
+      "url": "https://raw.githubusercontent.com/Rezzak00/pc-monitor-releases/main/PC-Monitor_0.2.0_x64-setup.exe"
+    }
+  }
+}
